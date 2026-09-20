@@ -1,1 +1,2 @@
 1. CREATED REPOSITORY FOR WALK BIKE NEBRSKA
+2. Added Harrison Nordmeyer
